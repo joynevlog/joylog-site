@@ -10,17 +10,17 @@
 <style>
   :root { --canvas:#FFF8F3; --deep:#FCEDE3; --card:#FFFFFF; --stroke:#F3E5DA; --ink:#4A3F38; --soft:#9A897C;
           --faint:#C9B8AB; --accent:#F98F6C; --accentSoft:#FFE3D6; --onAccent:#FFFFFF;
-          --sleep:#8F86D6; --sleepSoft:#E7E4F9; --play:#E9A62B; --playSoft:#FDEECB;
+          --sleep:#8F86D6; --sleepSoft:#E7E4F9; --policy:#5FA8E0; --policySoft:#DBECFB;
           --shadow: 0 10px 24px rgba(138,106,85,.22); }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme=light]) { --canvas:#1F1B19; --deep:#191514; --card:#2C2523; --stroke:#3C332E; --ink:#F7ECE4; --soft:#BBA99C;
             --faint:#7E6E64; --accent:#FFB295; --accentSoft:#4B342B; --onAccent:#241E1B;
-            --sleep:#B3ABEE; --sleepSoft:#332E4B; --play:#F8CA70; --playSoft:#453719;
+            --sleep:#B3ABEE; --sleepSoft:#332E4B; --policy:#9DCCF1; --policySoft:#24394B;
             --shadow: 0 10px 24px rgba(0,0,0,.5); }
   }
   :root[data-theme=dark] { --canvas:#1F1B19; --deep:#191514; --card:#2C2523; --stroke:#3C332E; --ink:#F7ECE4; --soft:#BBA99C;
             --faint:#7E6E64; --accent:#FFB295; --accentSoft:#4B342B; --onAccent:#241E1B;
-            --sleep:#B3ABEE; --sleepSoft:#332E4B; --play:#F8CA70; --playSoft:#453719;
+            --sleep:#B3ABEE; --sleepSoft:#332E4B; --policy:#9DCCF1; --policySoft:#24394B;
             --shadow: 0 10px 24px rgba(0,0,0,.5); }
   :root[data-theme=dark] { color-scheme: dark; } :root[data-theme=light] { color-scheme: light; }
   * { box-sizing: border-box; margin: 0; }
@@ -61,26 +61,27 @@
       </g>
       <g transform="translate(181 70) rotate(9 59 80) scale(.92)">
         <rect width="118" height="160" rx="18" fill="var(--card)" filter="url(#sh)"/>
-        <rect x="8" y="8" width="102" height="80" rx="12" fill="var(--playSoft)"/>
+        <rect x="8" y="8" width="102" height="80" rx="12" fill="var(--sleepSoft)"/>
         <g transform="translate(7 0)">
-          <g stroke="var(--play)" stroke-width="5" stroke-linecap="round" opacity=".5">
-            <path d="M59 17 V22 M59 72 V77 M29 47 H34 M84 47 H89 M38 26 L41.5 29.5 M76.5 64.5 L80 68 M80 26 L76.5 29.5 M41.5 64.5 L38 68"/>
-          </g>
-          <circle cx="59" cy="47" r="15" fill="var(--play)"/>
+          <circle cx="55" cy="49" r="21" fill="var(--sleep)"/>
+          <circle cx="66" cy="41" r="17.5" fill="var(--sleepSoft)"/>
+          <circle cx="31" cy="27" r="3.2" fill="var(--sleep)"/>
         </g>
-        <rect x="12" y="100" width="24" height="6" rx="3" fill="var(--play)"/>
+        <rect x="12" y="100" width="24" height="6" rx="3" fill="var(--sleep)"/>
         <rect x="12" y="114" width="80" height="8" rx="4" fill="var(--ink)" opacity=".75"/>
         <rect x="12" y="128" width="52" height="8" rx="4" fill="var(--ink)" opacity=".75"/>
         <rect x="12" y="144" width="84" height="5" rx="2.5" fill="var(--faint)"/>
       </g>
       <g transform="translate(104 46)">
         <rect width="118" height="168" rx="18" fill="var(--card)" filter="url(#sh)"/>
-        <rect x="8" y="8" width="102" height="86" rx="12" fill="var(--sleepSoft)"/>
-        <circle cx="56" cy="52" r="23" fill="var(--sleep)"/>
-        <circle cx="68" cy="43" r="19" fill="var(--sleepSoft)"/>
-        <circle cx="30" cy="28" r="3.5" fill="var(--sleep)"/>
-        <circle cx="86" cy="74" r="2.5" fill="var(--sleep)" opacity=".55"/>
-        <rect x="12" y="106" width="24" height="6" rx="3" fill="var(--sleep)"/>
+        <rect x="8" y="8" width="102" height="86" rx="12" fill="var(--policySoft)"/>
+        <circle cx="59" cy="31" r="12" fill="var(--policy)"/>
+        <rect x="53" y="38" width="12" height="18" rx="2" fill="var(--policy)"/>
+        <rect x="33" y="53" width="52" height="20" rx="7" fill="var(--policy)"/>
+        <rect x="41" y="61" width="36" height="4.5" rx="2.25" fill="var(--policySoft)"/>
+        <circle cx="27" cy="25" r="3.5" fill="var(--policy)"/>
+        <circle cx="91" cy="78" r="2.5" fill="var(--policy)" opacity=".55"/>
+        <rect x="12" y="106" width="24" height="6" rx="3" fill="var(--policy)"/>
         <rect x="12" y="120" width="90" height="8" rx="4" fill="var(--ink)" opacity=".75"/>
         <rect x="12" y="134" width="62" height="8" rx="4" fill="var(--ink)" opacity=".75"/>
         <rect x="12" y="150" width="80" height="5" rx="2.5" fill="var(--faint)"/>
@@ -92,7 +93,7 @@
     </svg>
   </div>
   <div class="body">
-    <h1>우리 아이 월령에 맞는 육아 글</h1>
+    <h1>새롭게 추가되거나 변경된 육아 정책과 월령에 맞는 육아 글을 알려드려요</h1>
     <p class="desc"><b>오늘</b> 탭, <b>패턴</b> 탭, <b>설정</b>에서 읽어요.</p>
   </div>
   <a class="cta" href="joylog://open/magazine">매거진 보기</a>
