@@ -44,6 +44,7 @@
 [data-topic=policy] { --t: var(--policy); --tSoft: var(--policySoft); --tDeep: var(--policyDeep); }
 [data-topic=growth] { --t: var(--growth); --tSoft: var(--growthSoft); --tDeep: var(--growthDeep); }
 [data-topic=prep] { --t: var(--prep); --tSoft: var(--prepSoft); --tDeep: var(--prepDeep); }
+[data-topic=money] { --t: var(--goods); --tSoft: var(--goodsSoft); --tDeep: var(--goodsDeep); }
 
 * { box-sizing: border-box; margin: 0; }
 html { -webkit-text-size-adjust: 100%; }
