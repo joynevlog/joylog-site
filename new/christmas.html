@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<script>var t=new URLSearchParams(location.search).get("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);</script>
+<title>메리 크리스마스 · 조이로그</title>
+<style>
+  :root { --card:#FFFFFF; --ink:#4A3F38; --soft:#9A897C;
+          --red:#D64F45; --green:#2E6B55; --onGreen:#FFFFFF;
+          --sky1:#172238; --sky2:#2A3D60; --ground:#F4F7F6; --ground2:#E3EAE7;
+          --shadow: 0 12px 26px rgba(0,0,0,.28); }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme=light]) { --card:#2C2523; --ink:#F7ECE4; --soft:#BBA99C;
+            --red:#FF8A80; --green:#6FBF9C; --onGreen:#13241D;
+            --sky1:#0F1726; --sky2:#1E2D49; --ground:#E9EEEC; --ground2:#C9D3CF;
+            --shadow: 0 12px 26px rgba(0,0,0,.55); }
+  }
+  :root[data-theme=dark] { --card:#2C2523; --ink:#F7ECE4; --soft:#BBA99C;
+            --red:#FF8A80; --green:#6FBF9C; --onGreen:#13241D;
+            --sky1:#0F1726; --sky2:#1E2D49; --ground:#E9EEEC; --ground2:#C9D3CF;
+            --shadow: 0 12px 26px rgba(0,0,0,.55); }
+  :root[data-theme=dark] { color-scheme: dark; } :root[data-theme=light] { color-scheme: light; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: ui-rounded, -apple-system, "Apple SD Gothic Neo", system-ui, sans-serif; background: var(--card);
+         color: var(--ink); -webkit-font-smoothing: antialiased; display: flow-root; }
+  .hero { position: relative; height: 232px; overflow: hidden; margin: 16px 16px 0; border-radius: 22px;
+          background: linear-gradient(180deg, var(--sky1) 0%, var(--sky2) 100%); }
+  .ground { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 64px; }
+  .pair { position: absolute; left: 0; right: 0; top: 52px; display: flex; align-items: center; justify-content: center; gap: 14px; }
+  .icon { width: 92px; height: 92px; border-radius: 20.6px; box-shadow: var(--shadow); }
+  .arrow { width: 34px; height: 34px; }
+  .snow { position: absolute; inset: 0; pointer-events: none; }
+  .flake { position: absolute; top: -10px; border-radius: 50%; background: #FFFFFF;
+           animation: fall linear infinite; will-change: transform; }
+  @keyframes fall {
+    0%   { transform: translate3d(0, 0, 0); }
+    50%  { transform: translate3d(var(--drift), 130px, 0); }
+    100% { transform: translate3d(0, 260px, 0); }
+  }
+  @media (prefers-reduced-motion: reduce) { .flake { animation: none; } }
+  .body { padding: 20px 22px 0; }
+  .close { display: block; margin: 4px 22px 12px; height: 46px; line-height: 46px; text-align: center;
+           font-size: 15px; font-weight: 600; color: var(--soft); text-decoration: none; }
+  h1 { font-size: 23px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; word-break: keep-all; }
+  .desc { margin-top: 10px; font-size: 16px; font-weight: 500; line-height: 1.55; color: var(--soft); word-break: keep-all; }
+  .desc b { font-weight: 800; color: var(--ink); }
+  .cta { display: block; margin: 18px 22px 0; height: 50px; border-radius: 22px; background: var(--green); color: var(--onGreen);
+         font-size: 16px; font-weight: 700; text-align: center; line-height: 50px; text-decoration: none; }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <div class="snow" id="snow" aria-hidden="true"></div>
+    <svg class="ground" viewBox="0 0 360 64" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 34 C 60 14, 120 18, 180 30 S 300 46, 360 26 L 360 64 L 0 64 Z" fill="var(--ground2)"/>
+      <path d="M0 46 C 70 30, 150 34, 210 44 S 320 54, 360 42 L 360 64 L 0 64 Z" fill="var(--ground)"/>
+    </svg>
+    <div class="pair">
+      <img class="icon" src="/new/christmas-before.png" alt="기존 아이콘">
+      <svg class="arrow" viewBox="0 0 34 34" aria-hidden="true"><path d="M6 17 H26 M19 9.5 L26.5 17 L19 24.5" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <img class="icon" src="/new/christmas-after.png" alt="크리스마스 아이콘">
+    </div>
+  </div>
+  <div class="body">
+    <h1>아이와 함께 따뜻하고 행복한 크리스마스 보내세요</h1>
+    <p class="desc">크리스마스를 맞아 아이콘을 변경하였습니다<br>변경된 아이콘으로 보시려면 업데이트해주세요</p>
+  </div>
+  <a class="cta" id="update" href="https://apps.apple.com/kr/app/id6804470047">업데이트하기</a>
+  <!-- 앱이 모르는 곳(joylog://open/…)은 시트를 닫기만 한다 — iOS·안드 둘 다(AC-11). 닫은 것으로 기억한다(AC-7). -->
+  <a class="close" href="joylog://open/close">닫기</a>
+  <script>
+    // 스토어 — 안드로이드 웹뷰면 Play, 아니면 App Store. 앱은 https 링크를 바깥으로 연다.
+    if (/Android/i.test(navigator.userAgent)) {
+      document.getElementById("update").href = "https://play.google.com/store/apps/details?id=app.joylog.android";
+    }
+    // 눈 — 매번 같은 자리(고정 씨앗). 음수 지연이라 열자마자 화면 가득 내린다.
+    (function () {
+      var box = document.getElementById("snow"), seed = 7;
+      function rnd() { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }
+      for (var i = 0; i < 34; i++) {
+        var f = document.createElement("span"), size = 2 + rnd() * 4, dur = 7 + rnd() * 7;
+        f.className = "flake";
+        f.style.left = (rnd() * 100) + "%";
+        f.style.width = f.style.height = size.toFixed(1) + "px";
+        f.style.opacity = (0.55 + rnd() * 0.45).toFixed(2);
+        f.style.setProperty("--drift", ((rnd() - 0.5) * 36).toFixed(0) + "px");
+        f.style.animationDuration = dur.toFixed(1) + "s";
+        f.style.animationDelay = (-rnd() * dur).toFixed(1) + "s";
+        box.appendChild(f);
+      }
+    })();
+  </script>
+</body>
+</html>
