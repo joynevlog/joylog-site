@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<script>var t=new URLSearchParams(location.search).get("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);</script>
+<title>새 기능 · 아기 얼굴 위젯</title>
+<style>
+  :root { --canvas:#FFF8F3; --deep:#FCEDE3; --card:#FFFFFF; --stroke:#F3E5DA; --ink:#4A3F38; --soft:#9A897C;
+          --faint:#C9B8AB; --accent:#F98F6C; --accentSoft:#FFE3D6; --onAccent:#FFFFFF;
+          --sleep:#8F86D6; --sleepSoft:#E7E4F9; --diaper:#5DBB9C; --diaperSoft:#D9F1E8;
+          --widget:#FEF3EB; --widgetInk:#4A3F38; --widgetSoft:#9A897C; --bezel:#3A302B;
+          --shadow: 0 10px 24px rgba(138,106,85,.22); --hero: url(widget-face-light.png); }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme=light]) { --canvas:#1F1B19; --deep:#191514; --card:#2C2523; --stroke:#3C332E; --ink:#F7ECE4; --soft:#BBA99C;
+            --faint:#7E6E64; --accent:#FFB295; --accentSoft:#4B342B; --onAccent:#241E1B;
+            --sleep:#B3ABEE; --sleepSoft:#332E4B; --diaper:#86D6BB; --diaperSoft:#203A32;
+            --widget:#1F1B19; --widgetInk:#F7ECE4; --widgetSoft:#BBA99C; --bezel:#0E0B0A;
+            --shadow: 0 10px 24px rgba(0,0,0,.5); --hero: url(widget-face-dark.png); }
+  }
+  :root[data-theme=dark] { --canvas:#1F1B19; --deep:#191514; --card:#2C2523; --stroke:#3C332E; --ink:#F7ECE4; --soft:#BBA99C;
+            --faint:#7E6E64; --accent:#FFB295; --accentSoft:#4B342B; --onAccent:#241E1B;
+            --sleep:#B3ABEE; --sleepSoft:#332E4B; --diaper:#86D6BB; --diaperSoft:#203A32;
+            --widget:#1F1B19; --widgetInk:#F7ECE4; --widgetSoft:#BBA99C; --bezel:#0E0B0A;
+            --shadow: 0 10px 24px rgba(0,0,0,.5); --hero: url(widget-face-dark.png); }
+  :root[data-theme=dark] { color-scheme: dark; } :root[data-theme=light] { color-scheme: light; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: ui-rounded, -apple-system, "Apple SD Gothic Neo", system-ui, sans-serif; background: var(--card);
+         color: var(--ink); -webkit-font-smoothing: antialiased; display: flow-root; }
+  .kicker { padding: 22px 72px 14px 22px; font-size: 17px; font-weight: 800; color: var(--accent); letter-spacing: -.2px; }
+  .hero { position: relative; height: 232px; overflow: hidden; margin: 0 16px; border-radius: 22px;
+          background: var(--hero) center / 370px 232px no-repeat,
+                      radial-gradient(120% 90% at 50% 0%, var(--accentSoft) 0%, var(--deep) 70%); }
+  .body { padding: 20px 22px 0; }
+  h1 { font-size: 23px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; word-break: keep-all; }
+  .desc { margin-top: 10px; font-size: 16px; font-weight: 500; line-height: 1.55; color: var(--soft); word-break: keep-all; }
+  .desc b { font-weight: 800; color: var(--ink); }
+  .cta { display: block; margin: 18px 22px 0; height: 50px; border-radius: 22px; background: var(--accent); color: var(--onAccent);
+         font-size: 16px; font-weight: 700; text-align: center; line-height: 50px; text-decoration: none; }
+  .close { display: block; margin: 4px 22px 12px; height: 44px; font-size: 15px; font-weight: 600; color: var(--soft);
+           text-align: center; line-height: 44px; text-decoration: none; }
+</style>
+</head>
+<body>
+  <p class="kicker">위젯이 변경되었어요</p>
+  <div class="hero" role="img" aria-label="아기 얼굴이 나오는 홈 화면 위젯"></div>
+  <div class="body">
+    <h1>위젯에 아기 얼굴이 나와요</h1>
+    <p class="desc">프로필 사진 속 얼굴로 <b>홈 화면</b> 위젯이 바뀌고, <b>잠금화면</b>에도 늘 띄워 둘 수 있어요.</p>
+  </div>
+  <a class="cta" href="joylog://open/lock-card">잠금화면에 띄우기</a>
+  <a class="close" href="joylog://open/close">닫기</a>
+</body>
+</html>
